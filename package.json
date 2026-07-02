@@ -1,10 +1,33 @@
 {
+  "name": "trainback",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server",
+    "dev":"nodemon server"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/me3010/back99.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/me3010/back99/issues"
+  },
+  "homepage": "https://github.com/me3010/back99#readme",
   "dependencies": {
-    "bcryptjs": "^3.0.3",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.3",
-    "mongodb": "^7.2.0",
-    "mongoose": "^9.6.1",
-    "validator": "^13.15.35"
+    "mongoose": "^9.7.3",
+    "nodemon": "^3.1.14"
   }
 }
